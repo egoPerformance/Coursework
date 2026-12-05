@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coursework Auth</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="auth-section" class="container">
+        <div class="forms-wrapper">
+
+            <div class="form-box" id="login-box">
+                <h2>Вход</h2>
+                <form id="login-form">
+                    <input type="email" id="login-email" placeholder="Email" required>
+                    <input type="password" id="login-password" placeholder="Пароль" required minlength="8">
+                    <button type="submit">Войти</button>
+                </form>
+                <p class="switch-text">Нет аккаунта? <a href="#" id="show-register">Зарегистрироваться</a></p>
+            </div>
+
+            <div class="form-box hidden" id="register-box">
+                <h2>Регистрация</h2>
+                <form id="register-form">
+                    <input type="text" id="reg-username" placeholder="Username" required>
+                    <input type="email" id="reg-email" placeholder="Email" required>
+                    <input type="password" id="reg-password" placeholder="Пароль" required minlength="8">
+                    <button type="submit">Создать аккаунт</button>
+                </form>
+                <p class="switch-text">Уже есть аккаунт? <a href="#" id="show-login">Войти</a></p>
+            </div>
+        </div>
+        <div id="auth-message" class="message"></div>
+    </div>
+
+    <div id="profile-section" class="container hidden">
+
+        <div class="profile-card">
+            <p><strong>ID:</strong> <span id="prof-id"></span></p>
+            <p><strong>Username:</strong> <span id="prof-username"></span></p>
+            <p><strong>Email:</strong> <span id="prof-email"></span></p>
+            <p><strong>Дата регистрации:</strong> <span id="prof-created"></span></p>
+        </div>
+
+        <div class="edit-card">
+            <h3>Редактировать профиль</h3>
+            <form id="update-form">
+                <input type="text" id="update-username" placeholder="Новый username" required>
+                <button type="submit">Сохранить изменения</button>
+            </form>
+        </div>
+
+        <div class="edit-card">
+            <h3>Смена пароля</h3>
+            <form id="password-form">
+                <input type="password" id="old-password" placeholder="Введите старый пароль" required minlength="8">
+                <input type="password" id="new-password" placeholder="Введите новый пароль" required minlength="8">
+                <input type="password" id="confirm-password" placeholder="Подтвердите новый пароль" required minlength="8">
+                <button type="submit">Сменить пароль</button>
+            </form>
+        </div>
+
+        <div class="actions">
+            <button id="btn-logout" class="danger">Выйти</button>
+        </div>
+        <div id="profile-message" class="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
