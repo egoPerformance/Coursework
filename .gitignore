@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# --- Виртуальные окружения ---
+.venv/
+venv/
+env/
+
+# --- Тесты и кэш ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+
+# --- Секреты ---
+# Игнорируем все .env файлы во всех папках
+.env
+.env.*
+# Но разрешаем коммитить шаблон из папки deploy
+!deploy/.env.example
+
+# --- Базы данных ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Логи ---
+*.log

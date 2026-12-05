@@ -1,0 +1,42 @@
+# --- Git ---
+.git/
+.gitignore
+
+# --- Python мусор ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+tests/
+docs/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+
+# --- Секреты ---
+# В образ секреты попадать не должны!
+.env
+.env.*
+deploy/.env
+!deploy/.env.example
+
+# --- Локальные БД и логи ---
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# --- Docker-файлы (чтобы не копировать их внутрь образа) ---
+Dockerfile
+docker-compose*.yaml
+docker-compose*.yml
+.dockerignore
+
+
