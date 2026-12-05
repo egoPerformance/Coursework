@@ -1,0 +1,6 @@
+frontend/**/*.html linguist-detectable=true
+frontend/**/*.css  linguist-detectable=true
+frontend/**/*.js   linguist-detectable=true
+
+frontend/**/*.js -linguist-generated
+frontend/**/*.css -linguist-generated
